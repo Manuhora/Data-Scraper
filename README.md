@@ -29,5 +29,7 @@ Half-points are preserved (e.g., `1288.5`) and “best finish” style values (e
 ---
 
 ## Sample Output
+```
 {'Driver Name': 'Oscar Piastri', 'Grand Prix Entered': '60', 'Career Points': '673', 'Highest Race Finish': '1 (x8)', 'Podiums': '22', 'Highest Grid Position': '1 (x4)', 'Pole Positions': '4', 'World Championships': '0', 'DNFs': '3'}
 {'Driver Name': 'Carlos Sainz', 'Grand Prix Entered': '220', 'Career Points': '1288.5', 'Highest Race Finish': '1 (x4)', 'Podiums': '27', 'Highest Grid Position': '1 (x6)', 'Pole Positions': '6', 'World Championships': '0', 'DNFs': '40'}
+```
