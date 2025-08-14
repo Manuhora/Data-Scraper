@@ -1,5 +1,6 @@
 from bs4 import BeautifulSoup
 import requests
+import pandas as pd
 
 all_driver_stats = []
 
@@ -18,9 +19,17 @@ for item in items:
     stat_name_column = stat_table.find_all('dt')
     stat_number_column = stat_table.find_all('dd')
 
+    misc = driver_soup.find_all('p', attr={'class': 'typography-module_body-xs-semibold__Fyfwn typography-module_lg_body-s-compact-semibold__cpAmk'})
+    print(misc)
+
     driver_stats = {'Driver Name': driver_name,}
 
     for name, number in zip(stat_name_column, stat_number_column):
         driver_stats[name.text.strip()] = number.text.strip()
 
-    print(driver_stats)
+
+    all_driver_stats.append(driver_stats)
+
+
+df = pd.DataFrame.from_records(all_driver_stats, index=None)
+df.to_csv('driver_stats.csv', index=False)
